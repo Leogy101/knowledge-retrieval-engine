@@ -16,6 +16,8 @@ project knowledge and explicit task continuity. Lexical retrieval can miss
 paraphrased or dispersed evidence; a successful search does not prove an answer is
 complete. General quality-preserving token or cost savings have **not** been established.
 
+This standalone project informs Sagekeel CORE, an AI performance engine under active development; this repository is not a release of CORE.
+
 ## Five-minute quickstart
 
 From the source checkout on a supported POSIX system with Python 3.11+ and SQLite FTS5:
